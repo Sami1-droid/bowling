@@ -1,0 +1,9 @@
+mediapipe==0.10.21
+numpy<2
+opencv-contrib-python<4.12
+pandas
+streamlit
+imageio[ffmpeg]
+pytest
+starlette==1.4.1
+fpdf2
